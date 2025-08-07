@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Excel Dropdown App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Dynamic Dropdown Application</h1>
+
+    <div id="dummy-inputs">
+      <select><option>Dummy 1</option></select>
+      <select><option>Dummy 2</option></select>
+      <select><option>Dummy 3</option></select>
+      <select><option>Dummy 4</option></select>
+      <select><option>Dummy 5</option></select>
+      <button onclick="showDiagram()">Next</button>
+    </div>
+
+    <div id="diagram-section" style="display:none;">
+      <p>Diagram placeholder (add link/image later)</p>
+
+      <div class="dropdowns">
+        <select id="dropdown1" onchange="filterSecond()"></select>
+        <select id="dropdown2"></select>
+        <select id="dropdown3"></select>
+        <select id="dropdown4"></select>
+        <select id="dropdown5"></select>
+        <input id="manualInput" placeholder="Enter manual value (dropdown 6)" />
+      </div>
+
+      <div id="output">
+        <h3>Results</h3>
+        <p id="columnsData"></p>
+        <p id="formulaResult"></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
